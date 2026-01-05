@@ -1,0 +1,7 @@
+{
+  "story_id": "contradict_causal_01",
+  "novel_id": "sample_novel", 
+  "backstory": "John left the village because of the great flood of 1947. The flood destroyed his family's cottage and forced everyone to evacuate. With nothing left, John had no choice but to seek work elsewhere.",
+  "expected": 0,
+  "notes": "CONTRADICTION: Novel says John left because of his father's betrayal, not a flood"
+}

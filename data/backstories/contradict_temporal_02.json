@@ -1,0 +1,7 @@
+{
+  "story_id": "contradict_temporal_02",
+  "novel_id": "sample_novel",
+  "backstory": "John and Mary got married in 1940, a beautiful ceremony in the village church. The whole village attended to celebrate their union. They had known each other since childhood.",
+  "expected": 0,
+  "notes": "CONTRADICTION: They met in 1942 and married in 1945. Cannot marry in 1940 before meeting."
+}

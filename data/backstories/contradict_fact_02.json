@@ -1,0 +1,7 @@
+{
+  "story_id": "contradict_fact_02",
+  "novel_id": "sample_novel",
+  "backstory": "Mary was born and raised in Edinburgh, Scotland. The Scottish highlands shaped her character and love of medicine. She only moved to England for university.",
+  "expected": 0,
+  "notes": "CONTRADICTION: Novel says Mary was born and raised in London"
+}

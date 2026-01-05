@@ -1,0 +1,7 @@
+{
+  "story_id": "contradict_fact_01",
+  "novel_id": "sample_novel",
+  "backstory": "Mary had a brother named Tom who helped her through medical school. Tom was always protective of his younger sister and encouraged her to pursue medicine. Their sibling bond was the foundation of Mary's strength.",
+  "expected": 0,
+  "notes": "CONTRADICTION: Novel explicitly states Mary was an only child"
+}

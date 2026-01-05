@@ -1,0 +1,7 @@
+{
+  "story_id": "contradict_temporal_01", 
+  "novel_id": "sample_novel",
+  "backstory": "John visited Paris in 1990 for his 70th birthday celebration. Mary organized the surprise trip, and they spent two wonderful weeks exploring the city of lights together. It was the happiest trip of their lives.",
+  "expected": 0,
+  "notes": "CONTRADICTION: John died in 1985, cannot visit Paris in 1990"
+}

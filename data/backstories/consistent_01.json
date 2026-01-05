@@ -1,0 +1,7 @@
+{
+  "story_id": "consistent_01",
+  "novel_id": "sample_novel",
+  "backstory": "John and Mary first met at a village event in the 1940s. Their connection was immediate, though circumstances kept them apart for many years. John worked various jobs in different cities during his time away from Millbrook. Eventually, they were reunited and found happiness together in their later years.",
+  "expected": 1,
+  "notes": "This backstory is consistent with the novel - no contradictions"
+}

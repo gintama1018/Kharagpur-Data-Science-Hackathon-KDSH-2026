@@ -1,0 +1,7 @@
+{
+  "story_id": "consistent_02",
+  "novel_id": "sample_novel",
+  "backstory": "During the years John was away from Millbrook, he often thought about returning. His work as a carpenter in Manchester taught him valuable skills. The memory of Mary at the village fair never left his mind.",
+  "expected": 1,
+  "notes": "Consistent - mentions facts that align with novel (carpenter in Manchester, village fair meeting)"
+}
